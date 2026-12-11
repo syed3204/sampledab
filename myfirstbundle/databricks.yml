@@ -18,7 +18,7 @@ targets:
   prod:
     mode: production
     workspace:
-      host: https://adb-7405617897579065.5.azuredatabricks.net
+      host: https://adb-7405613133304713.13.azuredatabricks.net
       # We always use /Users/syed3204@gmail.com for all resources to make sure we only have a single copy.
       root_path: /Users/syed3204@gmail.com/.bundle/${bundle.name}/${bundle.target}
     run_as:
