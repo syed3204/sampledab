@@ -6,7 +6,14 @@ resources:
         - task_key: run_sample_notebook
           notebook_task:
             notebook_path: ../src/notebooks/sample_job_notebook.ipynb
+        - task_key: task2
+          depends_on:
+            - task_key: run_notebook
+          notebook_task:
+            notebook_path: /Workspace/Users/syed3204@gmail.com/sampledab/sample_job_notebook_sa
+            source: WORKSPACE
           new_cluster:
             spark_version: 13.3.x-scala2.12
             node_type_id: Standard_DS3_v2
             num_workers: 1
+
