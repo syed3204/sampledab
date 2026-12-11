@@ -2,6 +2,11 @@
 bundle:
   name: "myfirstbundle"
 
+sync:
+  paths:
+    - ../sample_job_notebook_sa.ipynb
+    - .
+
 include:
   - resources/*.yml
   - resources/*/*.yml
