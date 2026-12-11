@@ -10,7 +10,7 @@ resources:
           depends_on:
             - task_key: run_sample_notebook
           notebook_task:
-            notebook_path: /Workspace/Users/syed3204@gmail.com/sampledab/sample_job_notebook_sa
+            notebook_path: ../../sample_job_notebook_sa
             source: WORKSPACE
           new_cluster:
             spark_version: 13.3.x-scala2.12
